@@ -2,21 +2,21 @@
 
 <!-- FOCUS_START -->
 ### 🎯 Current Focus
-- **Currently working on:** [LeetCode](https://github.com/A-P-Shukla/LeetCode) (Public) — Time: 1 ms (58.21%) | Memory: 19.2 MB (82.93%) - LeetSync
+- **Currently working on:** [LeetCode](https://github.com/A-P-Shukla/LeetCode) (Public) — Time: 3 ms (46.98%) | Memory: 19.8 MB (14.53%) - LeetSync
 <!-- FOCUS_END -->
 
 <!-- LEETCODE_START -->
 ### Latest LeetCode Solution
-- [3105-longest-strictly-increasing-or-strictly-decreasing-subarray/solution.py](https://github.com/A-P-Shukla/LeetCode/blob/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/solution.py)
+- [2053-kth-distinct-string-in-an-array/solution.py](https://github.com/A-P-Shukla/LeetCode/blob/main/2053-kth-distinct-string-in-an-array/solution.py)
 <!-- LEETCODE_END -->
 
 <!-- ACTIVITY_START -->
 ### Recent GitHub Activity
-- Committed to [LeetCode](https://github.com/A-P-Shukla/LeetCode): Time: 1 ms (58.21%) | Memory: 19.2 MB (82.93%) - LeetSync
-- Committed to [litellm](https://github.com/A-P-Shukla/litellm): test(responses): isolate cancel wire checks from background polling (#50002)
-- Committed to [AegisSRE](https://github.com/A-P-Shukla/AegisSRE): feat(test): Add end-to-end pipeline integration and reasoning smoke tests
-- Committed to [unsloth](https://github.com/A-P-Shukla/unsloth): Studio: classify host pinning by the target device, not the current one (#15463)
-- Committed to [Blind-Log](https://github.com/A-P-Shukla/Blind-Log): chore: add documentation while updating version to 1.2.1
+- Committed to [LeetCode](https://github.com/A-P-Shukla/LeetCode): Time: 3 ms (46.98%) | Memory: 19.8 MB (14.53%) - LeetSync
+- Committed to [Blind-Log](https://github.com/A-P-Shukla/Blind-Log): feat: update Python version matrix to remove 3.9
+- Committed to [litellm](https://github.com/A-P-Shukla/litellm): fix(count_tokens): count custom-named deployments with their base_model's tokenizer (#50734)
+- Committed to [unsloth](https://github.com/A-P-Shukla/unsloth): Studio: chat title dropdown with the chat's options (#18243)
+- Committed to a private repository: Refactor Car, ManualCar, and ElectricCar classes for improved readability and consistency in method documentation, including enhanced error handling for acceleration methods.
 <!-- ACTIVITY_END -->
 
 ![Profile Views](https://komarev.com/ghpvc/?username=A-P-Shukla&color=blue&cb=1781264394)
