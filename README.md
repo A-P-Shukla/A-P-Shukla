@@ -51,7 +51,7 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 </p>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=A-P-Shukla&cb=1798653058">
+  <a href="https://komarev.com/ghpvc/?username=A-P-Shukla">
     <img src="https://komarev.com/ghpvc/?username=A-P-Shukla&label=Profile%20views&color=00FFFF&style=flat-square&cb=1798653058" alt="A-P-Shukla's profile views" />
   </a>
 </p>
