@@ -45,7 +45,7 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 
 ### 📈 Contribution Activity
 <p align="center">
-  <a href="https://github.com/A-P-Shukla?cb=1798653058">
+  <a href="https://github.com/A-P-Shukla">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-P-Shukla&theme=github_dark&cb=1798653058" alt="A-P-Shukla's GitHub contribution activity" />
   </a>
 </p>
@@ -59,7 +59,7 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  <a href="https://github.com/A-P-Shukla?cb=1798653058">
+  <a href="https://github.com/A-P-Shukla">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=A-P-Shukla&cache_seconds=7200&layout=compact&theme=dark&border_radius=10&cb=1798653058" alt="A-P-Shukla's GitHub Stats" />
   </a>
   <img src="https://streak-stats.demolab.com/?user=A-P-Shukla&theme=dark&hide_border=true&cache_seconds=86400&cb=1798653058" alt="A-P-Shukla's GitHub Streak" width="49%" />
@@ -72,7 +72,7 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <a href="https://github.com/A-P-Shukla?cb=1798653058">
+  <a href="https://github.com/A-P-Shukla">
     <img height="180em" src="https://github-readme-stats-tau-five-34.vercel.app/api/top-langs/?username=A-P-Shukla&layout=donut&count_private=true&theme=radical&cb=1798653058" alt="Top Languages" />
   </a>
 </p>
