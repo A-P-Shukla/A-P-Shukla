@@ -28,25 +28,28 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 
 ### 🛠️ **Tech Stack**
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,c,java,r,html,css,react,nextjs,nodejs,fastapi,flask,postgres,mongodb,redis,docker,aws,linux,git&perline=14" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,c,java,r,html,css,react,nextjs,nodejs,fastapi,flask,postgres,mongodb,redis,docker,aws,linux,git&perline=14" width="100%" alt="Technology stack" />
 </div>
 
 ---
 
 ### 📊 **Project Intelligence**
 
-| 🤖 Generative AI & Autonomous Agents | 👁️ Computer Vision & Applied ML | 💻 Software Engineering & CS Fundamentals |
-| :---: | :---: | :---: |
-| `9+` Projects | `5+` Projects | `20+` Projects |
-| Gemini, MCP, browser automation, RAG | ASL recognition, MediaPipe, YOLO, OpenCV | Python, C/C++, Java, TypeScript, FastAPI |
-| Tool-using agents and AI assistants | Assistive technology and real-time vision | APIs, security, cryptography, algorithms, full-stack systems |
+- **🤖 Generative AI & Autonomous Agents — `9+` Projects**  
+  Gemini, MCP, browser automation, RAG, tool-using agents, and AI assistants.
+
+- **👁️ Computer Vision & Applied ML — `5+` Projects**  
+  ASL recognition, MediaPipe, YOLO, OpenCV, and assistive technology.
+
+- **💻 Software Engineering & CS Fundamentals — `20+` Projects**  
+  Python, C/C++, Java, TypeScript, FastAPI, APIs, security, cryptography, algorithms, and full-stack systems.
 
 ---
 
 ### 📈 Contribution Activity
 <p align="center">
   <a href="https://github.com/A-P-Shukla">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-P-Shukla&theme=github_dark&cb=1798653058" alt="A-P-Shukla's GitHub contribution activity" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-P-Shukla&theme=github_dark&cb=1798653058" width="100%" alt="A-P-Shukla's GitHub contribution activity" />
   </a>
 </p>
 
@@ -60,13 +63,16 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 
 <p align="center">
   <a href="https://github.com/A-P-Shukla">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=A-P-Shukla&cache_seconds=7200&layout=compact&theme=dark&border_radius=10&cb=1798653058" alt="A-P-Shukla's GitHub Stats" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=A-P-Shukla&cache_seconds=7200&layout=compact&theme=dark&border_radius=10&cb=1798653058" width="100%" alt="A-P-Shukla's GitHub Stats" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=A-P-Shukla&theme=dark&hide_border=true&cache_seconds=86400&cb=1798653058" alt="A-P-Shukla's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=A-P-Shukla&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&cb=1798653058" alt="'s GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=A-P-Shukla&theme=dark&hide_border=true&cache_seconds=86400&cb=1798653058" width="100%" alt="A-P-Shukla's GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=A-P-Shukla&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&cb=1798653058" width="100%" alt="A-P-Shukla's GitHub Trophies" />
 </p>
 
 ## 🛠️ Languages & Tools
