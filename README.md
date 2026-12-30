@@ -79,7 +79,7 @@ _Akhand is evolving from algorithmic problem solving into production-oriented AI
 
 <p align="center">
   <a href="https://github.com/A-P-Shukla">
-    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A-P-Shukla&theme=github_dark&cb=1798653202" alt="Languages by repository" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A-P-Shukla&theme=github_dark&cb=1798653202" width="100%" alt="Languages by repository" />
   </a>
 </p>
 
